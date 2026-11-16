@@ -291,3 +291,10 @@ function starrating_extend_settings_navigation($settings, $node) {
         new pix_icon('i/report', '')
     ));
 }
+
+/**
+ * Whether the activity is branded, used by the app to show a logo.
+ */
+function starrating_is_branded() {
+    return true;
+}

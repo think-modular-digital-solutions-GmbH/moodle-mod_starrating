@@ -1,3 +1,19 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMinYMid meet">
-<path d="M12 3.13l2.61 5.29a.5.5 0 0 0 .38.27l5.84.85-4.23 4.12a.5.5 0 0 0-.14.44l1 5.82-5.22-2.75a.5.5 0 0 0-.47 0l-5.22 2.75 1-5.82a.5.5 0 0 0-.14-.44L3.17 9.54l5.84-.85a.5.5 0 0 0 .38-.27L12 3.13z" stroke="#212529" stroke-width="1" stroke-linejoin="round"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Ebene_1" data-name="Ebene 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #50bed7;
+        stroke-miterlimit: 10;
+        stroke-width: .5px;
+      }
+
+      .cls-2 {
+        fill: #ebebe3;
+      }
+    </style>
+  </defs>
+  <circle class="cls-2" cx="12" cy="11.82" r="9.44"/>
+  <path class="cls-1" d="M12,5.48l2.06,4.17,4.61.67-3.33,3.25.78,4.59-4.12-2.16-4.12,2.16.78-4.59-3.33-3.25,4.61-.67,2.06-4.17Z"/>
 </svg>
