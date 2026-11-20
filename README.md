@@ -80,6 +80,22 @@ time. It can be shortened only down to the highest rating anybody has given: a
 rating of eight has nowhere to go on a scale of five, so the form refuses it
 rather than hide or truncate what people said.
 
+### Colours
+
+The same settings page has an *Appearance* section with three site wide
+settings, which apply on the web and in the Moodle app:
+
+| Setting | Default | Effect |
+| :--- | :--- | :--- |
+| Star colour | empty | Colour of rated stars, picked or typed as a hex code. Empty keeps the standard gold |
+| Also colour the outline of empty stars | off | Draws unrated stars in the star colour too, instead of grey |
+| Also colour the activity icon | off | Draws the activity icon in the star colour on the course page, the activity page and in the app. The activity chooser keeps the standard icon |
+
+Choose a colour with a contrast of at least 3:1 against the page background.
+The app picks up a new colour after a pull to refresh; a new icon colour, or
+switching the icon colour on or off, needs *Purge caches* and a new login in
+the app.
+
 Users need `mod/starrating:rate`, which students, teachers and managers have by
 default. Guests and users without it see the stars as a read only display.
 
@@ -221,7 +237,8 @@ Built against WCAG 2.2 AA:
   of that activity.
 - A rated star is a filled icon, an unrated one an outline, so the rating is
   carried by shape and not by colour. It is repeated as visually hidden text.
-  The star colours reach at least 3:1 against a white background.
+  The default star colours reach at least 3:1 against a white background; a
+  colour set under *Appearance* is the admin's to check.
 - In the app the stars have a touch target above the WCAG 2.2 minimum.
 - The feedback text area has a visible label, and pressing Enter in it starts
   a new line, never a rating the user did not choose.

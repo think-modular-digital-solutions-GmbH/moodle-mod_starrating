@@ -36,6 +36,7 @@ $string['allowfeedback_desc'] = 'Voreinstellung für neue Aktivitäten: Unter de
 $string['allowfeedback_help'] = 'Zeigt unter den Sternen ein kurzes Textfeld, in dem man der Bewertung ein paar Zeilen Feedback mitgeben kann, bis zu 255 Zeichen. Der Text wird zusammen mit den Sternen gesendet und nur gespeichert, solange es eine Bewertung gibt: Wird die Bewertung zurückgezogen, wird auch der Text entfernt.
 
 Lehrende sehen das Feedback im Kursbericht neben jeder Bewertung.';
+$string['appearance'] = 'Darstellung';
 $string['applyfilter'] = 'Filter anwenden';
 $string['averagemixed'] = 'Durchschnitt {$a->percent}% der Skala aus {$a->count} Bewertungen, bei unterschiedlich langen Skalen';
 $string['averages'] = 'Durchschnittswerte';
@@ -47,6 +48,10 @@ $string['colaverage'] = 'Durchschnitt';
 $string['colcourse'] = 'Kurs';
 $string['colcriterion'] = 'Aktivität';
 $string['colfeedback'] = 'Feedback';
+$string['colouricon'] = 'Auch das Aktivitätssymbol einfärben';
+$string['colouricon_desc'] = 'Das Aktivitätssymbol in der Sternfarbe zeichnen, auf der Kursseite, auf der Aktivitätsseite und in der Moodle-App. Die Aktivitätsauswahl behält das Standardsymbol.';
+$string['colouroutline'] = 'Auch den Rand leerer Sterne einfärben';
+$string['colouroutline_desc'] = 'Auch den Umriss nicht bewerteter Sterne in der Sternfarbe zeichnen, statt in Grau.';
 $string['colrating'] = 'Bewertung';
 $string['colratings'] = 'Bewertungen';
 $string['colscale'] = 'Sterne';
@@ -106,6 +111,8 @@ $string['savefeedback'] = 'Feedback speichern';
 $string['showaverage'] = 'Durchschnitt anzeigen';
 $string['showaverage_desc'] = 'Voreinstellung für neue Aktivitäten: Durchschnitt und Anzahl der Bewertungen neben den Sternen anzeigen.';
 $string['showaverage_help'] = 'Zeigt neben den Sternen den Durchschnitt und die Anzahl der Bewertungen an.';
+$string['starcolour'] = 'Sternfarbe';
+$string['starcolour_desc'] = 'Farbe bewerteter Sterne als Hex-Code, etwa #0f6cbf. Leer lassen für das Standard-Gold. Wähle eine Farbe mit einem Kontrast von mindestens 3:1 zum Seitenhintergrund.';
 $string['starrating:addinstance'] = 'Neue Sternebewertung hinzufügen';
 $string['starrating:rate'] = 'Sternebewertung abgeben';
 $string['starrating:viewcoursereport'] = 'Sternebewertungen eines Kurses einschließlich der bewertenden Personen ansehen';

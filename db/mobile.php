@@ -43,6 +43,10 @@ global $CFG;
 // never reached the app. A fingerprint of the file changes with every edit.
 $stylesversion = hexdec(substr((string) sha1_file($CFG->dirroot . '/mod/starrating/styles.css'), 0, 7));
 
+// The activity icon in the star colour, when the site asks for it.
+$iconurl = \mod_starrating\local\appearance::get_icon_url();
+$icon = $iconurl ? $iconurl->out(false) : $CFG->wwwroot . '/mod/starrating/pix/monologo.svg';
+
 $addons = [
     'mod_starrating' => [
         'handlers' => [
@@ -52,7 +56,7 @@ $addons = [
                 'coursepagemethod' => 'mobile_course_page',
                 'init' => 'mobile_init',
                 'displaydata' => [
-                    'icon' => $CFG->wwwroot . '/mod/starrating/pix/monologo.svg',
+                    'icon' => $icon,
                     // Scopes the styles that hide the app's module icon and
                     // centre the stars on the course page.
                     'class' => 'starrating-app-item',

@@ -17,6 +17,7 @@
 namespace mod_starrating\output;
 
 use context_course;
+use mod_starrating\local\appearance;
 use mod_starrating\local\report;
 use html_table;
 use html_writer;
@@ -67,7 +68,7 @@ class renderer extends plugin_renderer_base {
                 'max' => $maxstars,
                 'count' => $count,
             ]),
-        ]);
+        ] + appearance::template_context());
     }
 
     /**

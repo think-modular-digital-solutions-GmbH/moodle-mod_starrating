@@ -27,6 +27,8 @@
     Context variables required for this template:
     * stars array List of on flags
     * label string The average in words
+    * colourstyle string Style attribute that sets the star colour, empty for the default
+    * colourclasses string Extra classes when the star colour is set
 
     Example context (json):
     {
@@ -34,7 +36,7 @@
         "label": "Average 3.8 of 5 from 12 ratings"
     }
 }}
-<span class="starrating-widget starrating-static">
+<span class="starrating-widget starrating-static {{colourclasses}}"{{#colourstyle}} style="{{colourstyle}}"{{/colourstyle}}>
     <span class="starrating-stars" aria-hidden="true">
         {{#stars}}
             <span class="starrating-star {{#on}}starrating-on{{/on}}{{^on}}starrating-off{{/on}}">

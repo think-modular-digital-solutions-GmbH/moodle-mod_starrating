@@ -54,6 +54,8 @@
     * feedbackmaxlength int Longest feedback that is stored
     * feedbacklabel string Label of the feedback field
     * savefeedbacklabel string Text of the button that saves the feedback alone
+    * colourstyle string Style attribute that sets the star colour, empty for the default
+    * colourclasses string Extra classes when the star colour is set
 
     Example context (json):
     {
@@ -82,7 +84,7 @@
 <div class="starrating-activity starrating-app-coursepage" data-cmid="{{cmid}}" data-courseid="{{courseid}}"
     data-userrating="{{userrating}}" data-canrate="{{#canrate}}1{{/canrate}}{{^canrate}}0{{/canrate}}">
     <span class="starrating-name">{{name}}</span>
-    <span class="starrating-widget" role="group" aria-label="{{name}}">
+    <span class="starrating-widget {{colourclasses}}"{{#colourstyle}} style="{{colourstyle}}"{{/colourstyle}} role="group" aria-label="{{name}}">
         <span class="sr-only visually-hidden" data-region="status">{{statustext}}</span>
         <span class="starrating-stars">
             {{#stars}}

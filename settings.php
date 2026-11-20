@@ -55,6 +55,33 @@ if ($ADMIN->fulltree) {
         get_string('allowfeedback_desc', 'mod_starrating'),
         0
     ));
+
+    $settings->add(new admin_setting_heading(
+        'mod_starrating/appearance',
+        get_string('appearance', 'mod_starrating'),
+        ''
+    ));
+
+    $settings->add(new admin_setting_configcolourpicker(
+        'mod_starrating/starcolour',
+        get_string('starcolour', 'mod_starrating'),
+        get_string('starcolour_desc', 'mod_starrating'),
+        ''
+    ));
+
+    $settings->add(new admin_setting_configcheckbox(
+        'mod_starrating/colouroutline',
+        get_string('colouroutline', 'mod_starrating'),
+        get_string('colouroutline_desc', 'mod_starrating'),
+        0
+    ));
+
+    $settings->add(new admin_setting_configcheckbox(
+        'mod_starrating/colouricon',
+        get_string('colouricon', 'mod_starrating'),
+        get_string('colouricon_desc', 'mod_starrating'),
+        0
+    ));
 }
 
 $ADMIN->add('reports', new admin_externalpage(

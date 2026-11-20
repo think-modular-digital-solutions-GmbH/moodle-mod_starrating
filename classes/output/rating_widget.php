@@ -18,6 +18,7 @@ namespace mod_starrating\output;
 
 use cm_info;
 use context_module;
+use mod_starrating\local\appearance;
 use mod_starrating\local\rating_manager;
 use mod_starrating\local\rating_token;
 use moodle_url;
@@ -125,7 +126,7 @@ class rating_widget implements renderable, templatable {
             'feedbackmaxlength' => rating_manager::MAX_FEEDBACK_LENGTH,
             'feedbacklabel' => get_string('feedbacklabel', 'mod_starrating'),
             'savefeedbacklabel' => get_string('savefeedback', 'mod_starrating'),
-        ];
+        ] + appearance::template_context();
     }
 
     /**

@@ -148,6 +148,23 @@ function starrating_get_coursemodule_info($coursemodule) {
 }
 
 /**
+ * Draw the activity icon in the star colour, when the site asks for it.
+ *
+ * Set per request rather than in the course cache, so that changing the colour
+ * takes effect without rebuilding every course cache.
+ *
+ * @param cm_info $cm The course module.
+ * @return void
+ */
+function starrating_cm_info_dynamic(cm_info $cm) {
+    $iconurl = \mod_starrating\local\appearance::get_icon_url();
+    if ($iconurl) {
+        // A custom icon URL is not filtered by the theme, so it keeps its colour.
+        $cm->set_icon_url($iconurl);
+    }
+}
+
+/**
  * Add the star rating to the course page, the way a label adds its text.
  *
  * This runs per request rather than from the course cache, because the stars

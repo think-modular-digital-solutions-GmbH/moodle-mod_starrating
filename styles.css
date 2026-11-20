@@ -152,6 +152,24 @@
     color: #8a6508;
 }
 
+/*
+ * A site wide star colour (Site administration, setting starcolour) arrives as
+ * the custom property --starrating-colour on the widget, which works on the web
+ * and in the Moodle app alike. Rated stars always take it, unrated ones only
+ * when their outline is to be coloured too. Hover darkens the colour.
+ */
+.starrating-widget.starrating-coloured .starrating-on,
+.starrating-widget.starrating-coloured-outline .starrating-off {
+    color: var(--starrating-colour);
+}
+
+.starrating-widget.starrating-coloured a.starrating-star:hover,
+.starrating-widget.starrating-coloured a.starrating-star:focus,
+.starrating-widget.starrating-coloured button.starrating-star:hover,
+.starrating-widget.starrating-coloured button.starrating-star:focus {
+    color: color-mix(in srgb, var(--starrating-colour) 75%, #000);
+}
+
 .starrating-widget button.starrating-star:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 2px;

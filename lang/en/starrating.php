@@ -36,6 +36,7 @@ $string['allowfeedback_desc'] = 'Default for new activities: show a short text f
 $string['allowfeedback_help'] = 'Shows a short text field below the stars, in which people can add a few lines of feedback to their rating, up to 255 characters. The text is sent together with the stars and is only stored while there is a rating: withdrawing the rating removes the text too.
 
 Teachers see the feedback next to each rating in the course report.';
+$string['appearance'] = 'Appearance';
 $string['applyfilter'] = 'Apply filter';
 $string['averagemixed'] = 'Average {$a->percent}% of the scale from {$a->count} ratings, on scales of different lengths';
 $string['averages'] = 'Averages';
@@ -47,6 +48,10 @@ $string['colaverage'] = 'Average';
 $string['colcourse'] = 'Course';
 $string['colcriterion'] = 'Activity';
 $string['colfeedback'] = 'Feedback';
+$string['colouricon'] = 'Also colour the activity icon';
+$string['colouricon_desc'] = 'Draw the activity icon in the star colour, on the course page, on the activity page and in the Moodle app. The activity chooser keeps the standard icon.';
+$string['colouroutline'] = 'Also colour the outline of empty stars';
+$string['colouroutline_desc'] = 'Draw the outline of stars that are not rated in the star colour too, instead of grey.';
 $string['colrating'] = 'Rating';
 $string['colratings'] = 'Ratings';
 $string['colscale'] = 'Stars';
@@ -106,6 +111,8 @@ $string['savefeedback'] = 'Save feedback';
 $string['showaverage'] = 'Show the average';
 $string['showaverage_desc'] = 'Default for new activities: show the average rating and the number of ratings next to the stars.';
 $string['showaverage_help'] = 'Shows the average rating and the number of ratings next to the stars.';
+$string['starcolour'] = 'Star colour';
+$string['starcolour_desc'] = 'Colour of rated stars, as a hex code such as #0f6cbf. Leave empty for the standard gold. Choose a colour with a contrast of at least 3:1 against the page background.';
 $string['starrating:addinstance'] = 'Add a new star rating';
 $string['starrating:rate'] = 'Submit a star rating';
 $string['starrating:viewcoursereport'] = 'View the star ratings of a course, including who rated what';

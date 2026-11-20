@@ -17,6 +17,7 @@
 namespace mod_starrating\output;
 
 use context_module;
+use mod_starrating\local\appearance;
 use mod_starrating\local\rating_manager;
 use moodle_url;
 
@@ -125,7 +126,7 @@ class mobile {
             'cansavefeedback' => $feedbackform && $userrating > 0,
             'saveparams' => self::build_params((int) $cm->id, $userrating),
             'savefeedbacklabel' => get_string('savefeedback', 'mod_starrating'),
-        ]);
+        ] + appearance::template_context());
 
         // The feedback is text the user typed, and the app compiles the template
         // with Angular, so it must never be part of the template, where {{ }}
@@ -208,7 +209,7 @@ class mobile {
             'feedbackmaxlength' => rating_manager::MAX_FEEDBACK_LENGTH,
             'feedbacklabel' => get_string('feedbacklabel', 'mod_starrating'),
             'savefeedbacklabel' => get_string('savefeedback', 'mod_starrating'),
-        ]);
+        ] + appearance::template_context());
 
         return [
             'templates' => [['id' => 'main', 'html' => $html]],

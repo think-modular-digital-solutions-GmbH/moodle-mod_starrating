@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- **Site wide star colour.** Under *Site administration → Plugins → Activity
+  modules → Star rating → Appearance*, a colour picker sets the colour of rated
+  stars instead of the standard gold. Two checkboxes also colour the outline of
+  empty stars and the activity icon. Works on the web and in the Moodle app.
+
 ### Changed
 
 - The activity icon is now an outlined star drawn with the same line weight as
