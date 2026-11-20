@@ -157,16 +157,26 @@
  * the custom property --starrating-colour on the widget, which works on the web
  * and in the Moodle app alike. Rated stars always take it, unrated ones only
  * when their outline is to be coloured too. Hover darkens the colour.
+ *
+ * The colour is set on the icon as well, not only on the star around it. A
+ * theme that colours buttons would otherwise win over the stars of an activity
+ * that asks for feedback, which are buttons, and the icon would inherit that.
  */
 .starrating-widget.starrating-coloured .starrating-on,
-.starrating-widget.starrating-coloured-outline .starrating-off {
+.starrating-widget.starrating-coloured .starrating-on .fa,
+.starrating-widget.starrating-coloured-outline .starrating-off,
+.starrating-widget.starrating-coloured-outline .starrating-off .fa {
     color: var(--starrating-colour);
 }
 
 .starrating-widget.starrating-coloured a.starrating-star:hover,
+.starrating-widget.starrating-coloured a.starrating-star:hover .fa,
 .starrating-widget.starrating-coloured a.starrating-star:focus,
+.starrating-widget.starrating-coloured a.starrating-star:focus .fa,
 .starrating-widget.starrating-coloured button.starrating-star:hover,
-.starrating-widget.starrating-coloured button.starrating-star:focus {
+.starrating-widget.starrating-coloured button.starrating-star:hover .fa,
+.starrating-widget.starrating-coloured button.starrating-star:focus,
+.starrating-widget.starrating-coloured button.starrating-star:focus .fa {
     color: color-mix(in srgb, var(--starrating-colour) 75%, #000);
 }
 
