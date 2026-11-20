@@ -52,7 +52,7 @@ function starrating_supports($feature) {
 
         default:
             if (defined('FEATURE_MOD_PURPOSE') && $feature === FEATURE_MOD_PURPOSE) {
-                return MOD_PURPOSE_COLLABORATION;
+                return MOD_PURPOSE_COMMUNICATION;
             }
 
             return null;
